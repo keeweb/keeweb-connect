@@ -22,9 +22,10 @@ export function createUIMenus(): void {
     const submitSuffix = supportsUnicodeMenus ? ' ⏎' : '';
     const ellipsis = supportsUnicodeMenus ? '…' : '...';
 
-    chrome.contextMenus.create(
-        {
-            id: 'keeweb-options',
+    chrome.contextMenus.removeAll(() => {
+        chrome.contextMenus.create(
+            {
+                id: 'keeweb-options',
             title: 'KeeWeb',
             contexts: ['editable']
         },
@@ -93,6 +94,7 @@ export function createUIMenus(): void {
             });
         }
     );
+    });
 }
 
 export function bindExtensionButtonClick(): void {
