@@ -4,6 +4,9 @@
       "id": "keeweb-connect-addon@keeweb.info"
     }
   },
+  "background": {
+    "scripts": ["js/background.js"]
+  },
   "commands": {
     "submit-auto": {
       "suggested_key": {
